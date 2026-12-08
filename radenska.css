@@ -34,3 +34,33 @@ nav a {
     font-weight: bold;
     transition: 0.3s;
 }
+
+.hero {
+    min-height: 500px;
+    background: linear-gradient(90deg, rgba(0,0,0,0.5),transparent),url("https://images.unsplash.com/photo-1433086966358-54859d0ed716?w=1600");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 8%;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #d71920;
+    color: white;
+    padding: 14px 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
