@@ -35,6 +35,16 @@ nav a {
     transition: 0.3s;
 }
 
+nav a:hover {
+    color: #d71920;
+}
+
+.search {
+    font-size: 28px;
+    cursor: pointer;
+    color:#d71920;
+}
+
 .hero {
     min-height: 500px;
     background: linear-gradient(90deg, rgba(0,0,0,0.5),transparent),url("https://images.unsplash.com/photo-1433086966358-54859d0ed716?w=1600");
@@ -46,6 +56,10 @@ nav a {
     color: white;
 }
 
+.hero-text {
+    max-width: 600px;
+}
+
 .hero h1 {
     font-size: 50px;
     margin-bottom: 20px;
@@ -54,6 +68,7 @@ nav a {
 .hero p {
     font-size: 18px;
     margin-bottom: 25px;
+    line-height: 1.6;
 }
 
 .btn {
@@ -63,4 +78,129 @@ nav a {
     padding: 14px 25px;
     text-decoration: none;
     font-weight: bold;
+    transition: 0.3;
+}
+
+.btn:hover {
+    background-color: #a90f17;
+    transform: translateY(-3px);
+}
+
+.about {
+    text-align: center;
+    padding: 70px 10%;
+    background-color: #f7f7f7;
+}
+
+.about h2 {
+    color:#d71920;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 700px;
+    margin: auto;
+}
+
+.srca {
+    text-align: center;
+    padding: 60px 10%;
+}
+
+.srca h2 {
+    color:#d71920;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.srca p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.srca-content {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+}
+
+.srca-content div{
+    color:#d71920;
+    font-size: 65px;
+    transition: 0.3s;
+}
+
+.srca-content div:hover {
+    transform: scale(1.2);
+}
+
+.prica {
+    background-color: #d71920;
+    color:#f7f7f7;
+    text-align: center;
+    padding: 80px 10%;
+}
+
+.prica h2{
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.prica p{
+    font-size: 19px;
+    line-height: 1.7;
+}
+
+.aktualno{
+    padding: 70px 8%;
+    text-align: center;
+    background-color: #f7f7f7;
+}
+
+.aktualno h2{
+    font-size: 32px;
+    color: #d71920;
+    margin-bottom: 40px;
+}
+
+.aktualno-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.aktualno-card{
+    background-color: #f7f7f7;
+    width: 350px;
+    padding-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+.aktualno-card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.aktualno-card img{
+    width: 250px;
+    height: 220px;
+    object-fit: cover;
+}
+
+.aktualno-card h3{
+    color: #d71920;
+    font-size: 22px;
+    margin: 20px 0 10px;
+}
+
+.aktualno-card p{
+    font-size: 16px;
+    padding: 0 15px;
+    line-height: 1.5;
 }
